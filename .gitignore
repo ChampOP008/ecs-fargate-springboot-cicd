@@ -1,0 +1,10 @@
+app/target/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform.lock.hcl
+crash.log
+.idea/
+*.iml
+.vscode/
