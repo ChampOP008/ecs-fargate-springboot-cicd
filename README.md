@@ -25,6 +25,24 @@ flowchart LR
     ecr --> t1 & t2
 ```
 
+## Screenshots
+
+**CI/CD pipeline on GitHub Actions.** Tests, Terraform checks and the Docker build run in parallel. The deploy job runs once AWS is connected through OIDC.
+
+![GitHub Actions pipeline](docs/screenshots/ci-pipeline.png)
+
+**API running locally.** Health probe, version endpoint, create and update, plus validation and not-found errors as RFC 7807 problem JSON.
+
+![API responses](docs/screenshots/api-local.png)
+
+**Test suite.**
+
+![mvn verify](docs/screenshots/tests.png)
+
+**On my portfolio:** [abhay-naik-portfolio.netlify.app](https://abhay-naik-portfolio.netlify.app/#projects)
+
+![Portfolio card](docs/screenshots/portfolio-card.png)
+
 ## What this project shows
 
 | Area | What I built |
